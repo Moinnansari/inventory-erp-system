@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment files
+.env
+.env.local
+
+# Databases
+*.db
+data/inventory.db
+backend/data/
+
+# Next.js
+.next/
+node_modules/
+
+# macOS
+.DS_Store
+
+# Private invoice data
+INWARD SHIPMENTS/
